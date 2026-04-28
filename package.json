@@ -1,0 +1,13 @@
+{
+  "name": "dimdim-crud",
+  "version": "1.0.0",
+  "description": "API CRUD com Node.js, Express e Redis para CP2 Docker",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "redis": "^4.6.13"
+  }
+}

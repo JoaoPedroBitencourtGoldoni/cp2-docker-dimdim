@@ -3,7 +3,10 @@
 Projeto desenvolvido para o 2º Checkpoint da disciplina DevOps Tools & Cloud Computing.
 
 ## Integrante representante
-RM564339
+João Pedro Bitencourt Goldoni - RM: 564339
+Nathan G.P. Mendes - RM: 564666
+Marina Tamagnini Magalhães - RM: 561786
+Vitória Maglio - RM: 563509 
 
 ## Tecnologias utilizadas
 - Docker
